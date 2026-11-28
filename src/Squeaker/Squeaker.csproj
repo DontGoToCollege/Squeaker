@@ -11,7 +11,7 @@
     <RootNamespace>Squeaker</RootNamespace>
     <AssemblyName>Squeaker</AssemblyName>
     <LangVersion>latest</LangVersion>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <Authors>DontGoToCollege</Authors>
     <Product>Squeaker</Product>
     <Description>Mouse cursor customizer for Windows</Description>

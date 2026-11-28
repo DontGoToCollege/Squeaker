@@ -18,7 +18,7 @@ $archive = Join-Path $root "Versions\Archive\Squeaker-$version.exe"
 if (-not $Test -and (Test-Path $archive)) { throw "Version $version is already archived. Raise <Version> in the csproj, then publish again." }
 
 & $dotnet publish $proj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true `
-    -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o $out
+    -p:IncludeNativeLibrariesForSelfExtract=true -o $out  # not compressed: that unpacks every assembly into RAM at start (over 60 MB more)
 if ($LASTEXITCODE -ne 0) { throw "Publish failed." }
 Get-ChildItem $out -File | Where-Object { $_.Name -ne "Squeaker.exe" } | Remove-Item -Force
 
