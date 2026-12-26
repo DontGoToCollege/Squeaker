@@ -169,6 +169,10 @@ public static class SelfTest
                 var still = Pix.FromBitmap(ClickEffects.Still(kind, "#0A84FF", 64, 0.4));
                 Check(still.P.Where((_, i) => i % 4 == 3).Any(a => a > 40), $"the {kind} effect draws something");
             }
+
+            var window = new MainWindow();   // built, never shown
+            Check(window.Title == "Squeaker " + App.Version, "the window title carries the version");
+            window.CloseQuietly();
         }
         catch (Exception e) { fails.Add("crashed: " + e); }
         finally

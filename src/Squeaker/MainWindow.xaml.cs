@@ -39,6 +39,8 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        Title = $"Squeaker {App.Version}";
+        NameText.Text = Title;
         AppIcon.Source = Icon = LoadIcon();
         VersionText.Text = "Squeaker " + App.Version;
         previewTimer.Tick += (_, _) => { previewTimer.Stop(); RenderPreviews(); };

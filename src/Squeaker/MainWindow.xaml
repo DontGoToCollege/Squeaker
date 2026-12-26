@@ -21,7 +21,7 @@
                 <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="8,50,0,26">
                     <Image x:Name="AppIcon" Width="42" Height="42" RenderOptions.BitmapScalingMode="HighQuality"/>
                     <StackPanel Margin="12,0,0,0" VerticalAlignment="Center">
-                        <TextBlock Text="Squeaker" FontSize="18" FontWeight="SemiBold" FontFamily="{StaticResource DisplayFont}"/>
+                        <TextBlock x:Name="NameText" Text="Squeaker" FontSize="18" FontWeight="SemiBold" FontFamily="{StaticResource DisplayFont}"/>
                         <TextBlock Text="Cursor studio" FontSize="12" Foreground="{DynamicResource Text2}" Margin="0,1,0,0"/>
                     </StackPanel>
                 </StackPanel>
